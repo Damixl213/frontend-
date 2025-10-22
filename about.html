@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Me • HNG</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header" data-animate="fade-up">
+    <div class="about-hero" role="banner" aria-labelledby="about-hero-title">
+      <div class="about-hero-content">
+        <h1 id="about-hero-title" class="site-title">About Me</h1>
+        <p class="lead">I’m Mr. Damilola, a software engineer and creative developer passionate about building modern, responsive, and impactful digital experiences. I specialize in front-end and full-stack development using React, Django, and Tailwind</p>
+      </div>
+      <div class="about-hero-visual" aria-hidden="true">
+        <!-- small futuristic svg accent -->
+        <svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#8a2be2"/><stop offset="1" stop-color="#4c1d95"/></linearGradient></defs>
+          <rect x="6" y="6" width="76" height="76" rx="14" stroke="url(#g1)" stroke-width="3" opacity=".95"/>
+          <circle cx="44" cy="28" r="6" fill="url(#g1)" />
+          <path d="M28 54 L44 38 L60 54" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" data-testid="test-about-page" role="main">
+    <div class="about-grid" data-animate="fade-up">
+      <section class="about-card" aria-labelledby="bio-heading" data-testid="test-about-bio">
+        <h2 id="bio-heading">Bio</h2>
+        <p>Software engineer and creative developer passionate about building modern, functional, and visually stunning digital experiences.</p>
+      </section>
+
+      <section class="about-card" aria-labelledby="goals-heading" data-testid="test-about-goals">
+        <h2 id="goals-heading">Goals in this program</h2>
+        <h3 class="sr-only">List of goals</h3>
+        <ul>
+          <li>Master modern front-end patterns and tooling</li>
+          <li>Ship accessible interfaces with tests</li>
+          <li>Learn deployment & backend integration basics</li>
+        </ul>
+      </section>
+
+      <section class="about-card" aria-labelledby="confidence-heading" data-testid="test-about-confidence">
+        <h2 id="confidence-heading">Areas of low confidence</h2>
+        <p>More experience with backend APIs, authentication patterns, and CI/CD pipelines will increase my confidence.</p>
+      </section>
+
+      <section class="about-card full" aria-labelledby="future-heading" data-testid="test-about-future-note">
+        <h2 id="future-heading">Note to future self</h2>
+        <p class="future-note">Keep shipping small, tested features. Prioritize clarity, seek feedback early, and automate repetitive tasks. Remember: consistency compounds.</p>
+      </section>
+
+      <section class="about-card" aria-labelledby="extra-heading" data-testid="test-about-extra">
+        <h2 id="extra-heading">Extra thoughts</h2>
+        <p>A visionary creator who blends tech, design, and strategy to build the future.</p>
+      </section>
+    </div>
+  </main>
+
+  <nav class="main-nav" aria-label="Primary" role="navigation">
+    <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html" aria-current="page">About</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div id="site-loader" class="site-loader" role="status" aria-label="Loading site" aria-live="polite">
+    <div class="spinner" aria-hidden="true"></div>
+  </div>
+
+<script src="./app.js"></script>
+</body>
+</html>

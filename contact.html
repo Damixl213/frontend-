@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us • HNG</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="site-loader" class="site-loader" role="status" aria-label="Loading site" aria-live="polite">
+    <div class="spinner" aria-hidden="true"></div>
+  </div>
+
+  <header class="site-header" data-animate="fade-up">
+    <h1>Contact Us</h1>
+    <p class="lead">We'd love to hear from you — accessible form below.</p>
+  </header>
+
+  <main class="container" id="main-content">
+    <form id="contact-form" novalidate aria-describedby="contact-form-instructions" class="contact-form" data-animate="fade-up">
+      <p id="contact-form-instructions" class="sr-only">All fields are required. Email must be valid. Message must be at least 10 characters.</p>
+
+      <div class="form-group">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" data-testid="test-contact-name" aria-describedby="error-name" required />
+        <span role="alert" id="error-name" class="error" data-testid="test-contact-error-name" aria-live="polite"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" data-testid="test-contact-email" aria-describedby="error-email" required />
+        <span role="alert" id="error-email" class="error" data-testid="test-contact-error-email" aria-live="polite"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" type="text" data-testid="test-contact-subject" aria-describedby="error-subject" required />
+        <span role="alert" id="error-subject" class="error" data-testid="test-contact-error-subject" aria-live="polite"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" data-testid="test-contact-message" aria-describedby="error-message" required></textarea>
+        <span role="alert" id="error-message" class="error" data-testid="test-contact-error-message" aria-live="polite"></span>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" data-testid="test-contact-submit" class="btn send-btn" aria-live="polite">
+          <span class="btn-label">Send message</span>
+          <!-- spinner shown while sending -->
+          <span class="btn-spinner" aria-hidden="true"></span>
+          <!-- check shown when sent -->
+          <svg class="btn-check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div role="status" id="contact-success" class="success" data-testid="test-contact-success" aria-live="polite" hidden>
+        Thank you — your message has been sent.
+      </div>
+    </form>
+  </main>
+
+  <nav class="main-nav" aria-label="Primary" role="navigation">
+    <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+
+<script src="./app.js"></script>
+</body>
+</html>
